@@ -5,4 +5,4 @@
 * Users receive different functionality depending on whether they are signed in or out
 * Full functionality is given to those who are signed into an account they made
    * Users can leave reviews
-   * Users can leave likes that can be gone back to later
+   * Users can leave likes that can be all viewed at any time
