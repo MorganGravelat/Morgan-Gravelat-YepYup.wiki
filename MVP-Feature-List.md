@@ -20,6 +20,6 @@
 
 # Likes
 * Logged in users will be able to like any business on yelp they like
-   * Businesses can be liked from the like tab on a businesses page
+   * Businesses can be liked from the like button on a businesses page
 * Logged in users will be able to view their likes from the likes tab
 * Logged in users will be able to easily delete likes directly form the likes tab
