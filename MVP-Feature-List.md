@@ -1,3 +1,7 @@
+#Index
+* [Read Me](https://github.com/MorganGravelat/Morgan-Gravelat-YepYup/wiki/READ-ME)
+* [Database Schema](https://github.com/MorganGravelat/Morgan-Gravelat-YepYup/wiki/Database-Schema)
+
 # Account Functionality 
 * Users can register for an account
 * Users can sign in and logout of their account once made
