@@ -1,4 +1,4 @@
-#Index
+# Index
 * [Read Me](https://github.com/MorganGravelat/Morgan-Gravelat-YepYup/wiki/READ-ME)
 * [Database Schema](https://github.com/MorganGravelat/Morgan-Gravelat-YepYup/wiki/Database-Schema)
 
